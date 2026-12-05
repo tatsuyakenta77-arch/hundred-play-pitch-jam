@@ -9,6 +9,8 @@ Core loop, Why replay), at most 120 words and 800 characters, plain text.
 The program validates those limits before writing, so a bad pitch can
 never reach the grader. The output is fully deterministic: two runs
 produce byte-identical files.
+
+Measured on the shipped pitch: 575 characters, 108 words, 4 lines.
 """
 
 import os
